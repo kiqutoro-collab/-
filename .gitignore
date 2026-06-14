@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Generated model weights and experiment reports
+model/
+reports/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Editor/project metadata
+.idea/
+.vscode/
